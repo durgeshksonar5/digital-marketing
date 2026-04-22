@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | LUXE Agency</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-barba="wrapper">
+    <div id="bg-canvas"></div>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">LUXE</a>
+        <ul class="nav-links">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="services.html" class="nav-link active">Services</a></li>
+            <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="contact.html" class="nav-cta">Start Project</a>
+    </nav>
+
+    <main data-barba="container" data-barba-namespace="services">
+        <section class="hero" style="height: 60vh;">
+            <span class="hero-sub">What We Do</span>
+            <h1 class="hero-title">Exquisite <span class="accent">Solutions</span></h1>
+            <p class="hero-desc">Tailored strategies and designs that push the boundaries of the digital world.</p>
+        </section>
+
+        <section class="services-list">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 40px;">
+                <div class="glass-card">
+                    <h2 style="color: var(--accent-gold); margin-bottom: 20px;">Brand Strategy</h2>
+                    <p>We define the soul of your brand, creating a unique narrative that resonates with the elite market. From positioning to voice, we ensure consistency across all touchpoints.</p>
+                </div>
+                <div class="glass-card">
+                    <h2 style="color: var(--accent-gold); margin-bottom: 20px;">UX/UI Design</h2>
+                    <p>Art meets functionality. Our designs are intuitive, immersive, and visually stunning, providing a seamless journey for your high-value customers.</p>
+                </div>
+                <div class="glass-card">
+                    <h2 style="color: var(--accent-gold); margin-bottom: 20px;">Web Development</h2>
+                    <p>Using the latest technologies to build fast, secure, and scalable websites. We specialize in high-performance animations and 3D integrations.</p>
+                </div>
+                <div class="glass-card">
+                    <h2 style="color: var(--accent-gold); margin-bottom: 20px;">Digital Marketing</h2>
+                    <p>Strategic campaigns designed to reach the right audience at the right time. We focus on conversion and long-term brand equity.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="process">
+            <h2 style="text-align: center; margin-bottom: 60px; font-size: 3rem;">Our Process</h2>
+            <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 20px;">
+                <div style="text-align: center; max-width: 200px;">
+                    <div style="font-size: 3rem; color: var(--accent-gold); font-weight: 700;">01</div>
+                    <h4>Discovery</h4>
+                </div>
+                <div style="width: 100px; height: 1px; background: var(--glass-border); align-self: center;"></div>
+                <div style="text-align: center; max-width: 200px;">
+                    <div style="font-size: 3rem; color: var(--accent-gold); font-weight: 700;">02</div>
+                    <h4>Strategy</h4>
+                </div>
+                <div style="width: 100px; height: 1px; background: var(--glass-border); align-self: center;"></div>
+                <div style="text-align: center; max-width: 200px;">
+                    <div style="font-size: 3rem; color: var(--accent-gold); font-weight: 700;">03</div>
+                    <h4>Design</h4>
+                </div>
+                <div style="width: 100px; height: 1px; background: var(--glass-border); align-self: center;"></div>
+                <div style="text-align: center; max-width: 200px;">
+                    <div style="font-size: 3rem; color: var(--accent-gold); font-weight: 700;">04</div>
+                    <h4>Launch</h4>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <span class="footer-logo">LUXE</span>
+                <p class="footer-desc">The world's leading creative agency for luxury brands.</p>
+            </div>
+            <div class="footer-col">
+                <h4 class="footer-title">Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 class="footer-title">Follow Us</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">Behance</a></li>
+                    <li><a href="#">Dribbble</a></li>
+                    <li><a href="#">LinkedIn</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 class="footer-title">Contact</h4>
+                <p class="footer-desc">hello@luxe-agency.com<br>+1 (555) 123-4567</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 LUXE Agency. All Rights Reserved.</p>
+            <p>Designed by Antigravity</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1/bundled/lenis.min.js"></script>
+    <script src="https://unpkg.com/@barba/core"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    
+    <script src="assets/js/background.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | LUXE Agency</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: start;
+        }
+        .contact-form {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            padding: 50px;
+            border-radius: 20px;
+            backdrop-filter: blur(20px);
+        }
+        .contact-form .form-group {
+            margin-bottom: 30px;
+        }
+        .contact-form label {
+            display: block;
+            margin-bottom: 10px;
+            color: var(--accent-gold);
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 600;
+        }
+        .contact-form input, .contact-form textarea, .contact-form select {
+            width: 100%;
+            padding: 15px 0;
+            background: transparent;
+            border: none;
+            border-bottom: 1px solid var(--glass-border);
+            color: white;
+            font-size: 1.1rem;
+            transition: var(--transition-smooth);
+        }
+        .contact-form input:focus, .contact-form textarea:focus {
+            outline: none;
+            border-bottom-color: var(--accent-gold);
+            padding-left: 10px;
+        }
+        .contact-info {
+            padding: 50px;
+        }
+        .contact-info-item {
+            margin-bottom: 50px;
+        }
+        .contact-info-item h4 {
+            color: var(--accent-gold);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+            font-size: 0.9rem;
+        }
+        .contact-info-item p {
+            font-size: 1.5rem;
+            color: var(--text-main);
+            font-family: var(--font-heading);
+            line-height: 1.4;
+        }
+        .social-link {
+            display: inline-block;
+            margin-right: 30px;
+            font-size: 1rem;
+            color: var(--text-muted);
+            transition: var(--transition-smooth);
+            position: relative;
+        }
+        .social-link:hover {
+            color: var(--accent-gold);
+            transform: translateY(-5px);
+        }
+        .map-section {
+            margin-top: 100px;
+            width: 100%;
+            height: 400px;
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid var(--glass-border);
+            filter: grayscale(1) invert(1) contrast(1.2);
+            opacity: 0.7;
+            transition: var(--transition-smooth);
+        }
+        .map-section:hover {
+            opacity: 1;
+            filter: grayscale(0.5) invert(1);
+        }
+        @media (max-width: 992px) {
+            .contact-container {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            .contact-form, .contact-info {
+                padding: 30px;
+            }
+        }
+    </style>
+</head>
+<body data-barba="wrapper">
+    <div id="bg-canvas"></div>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">LUXE</a>
+        <ul class="nav-links">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="services.html" class="nav-link">Services</a></li>
+            <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+            <li><a href="contact.html" class="nav-link active">Contact</a></li>
+        </ul>
+        <a href="contact.html" class="nav-cta">Start Project</a>
+    </nav>
+
+    <main data-barba="container" data-barba-namespace="contact">
+        <section class="hero" style="height: 50vh;">
+            <span class="hero-sub">Get In Touch</span>
+            <h1 class="hero-title">Let's Create <span class="accent">Something</span> Great</h1>
+        </section>
+
+        <section class="contact-section">
+            <div class="contact-container">
+                <div class="contact-form">
+                    <form action="#">
+                        <div class="form-group">
+                            <label>Full Name</label>
+                            <input type="text" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Email Address</label>
+                            <input type="email" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Project Budget</label>
+                            <select>
+                                <option>$10k - $25k</option>
+                                <option>$25k - $50k</option>
+                                <option>$50k - $100k</option>
+                                <option>$100k+</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Project Details</label>
+                            <textarea rows="4" placeholder="Tell us about your project..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary" style="width: 100%; border: none; cursor: pointer;">Send Message</button>
+                    </form>
+                </div>
+
+                <div class="contact-info">
+                    <div class="contact-info-item">
+                        <h4>Headquarters</h4>
+                        <p>123 Luxury Ave, Suite 100<br>Beverly Hills, CA 90210</p>
+                    </div>
+                    <div class="contact-info-item">
+                        <h4>Inquiries</h4>
+                        <p>hello@luxe-agency.com<br>+1 (555) 123-4567</p>
+                    </div>
+                    <div class="contact-info-item">
+                        <h4>Social Presence</h4>
+                        <div class="social-links">
+                            <a href="#" class="social-link">Instagram</a>
+                            <a href="#" class="social-link">Behance</a>
+                            <a href="#" class="social-link">LinkedIn</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Map Section -->
+            <div class="map-section">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d100000!2d-118.4!3d34.0!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c2bc3703f20955%3A0x5e2a22055106190e!2sBeverly%20Hills%2C%20CA!5e0!3m2!1sen!2sus!4v1620000000000!5m2!1sen!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <span class="footer-logo">LUXE</span>
+                <p class="footer-desc">The world's leading creative agency for luxury brands.</p>
+            </div>
+            <div class="footer-col">
+                <h4 class="footer-title">Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 class="footer-title">Follow Us</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">Behance</a></li>
+                    <li><a href="#">Dribbble</a></li>
+                    <li><a href="#">LinkedIn</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 class="footer-title">Contact</h4>
+                <p class="footer-desc">hello@luxe-agency.com<br>+1 (555) 123-4567</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 LUXE Agency. All Rights Reserved.</p>
+            <p>Designed by Antigravity</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1/bundled/lenis.min.js"></script>
+    <script src="https://unpkg.com/@barba/core"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    
+    <script src="assets/js/background.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
